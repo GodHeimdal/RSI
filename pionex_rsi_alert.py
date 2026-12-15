@@ -32,9 +32,9 @@ SIMBOLOS = [
     "METAX_USDT_PERP",   # Meta tokenizado
     "WTI_USDT_PERP",
 ]
-NIVEL_SOBREVENTA = 30
+NIVEL_SOBREVENTA = 25
 AVISAR_SOBRECOMPRA = True   # True = también avisa al cruzar hacia arriba de 70
-NIVEL_SOBRECOMPRA = 70
+NIVEL_SOBRECOMPRA = 75
 
 # --- Alertas DIARIAS: cada una con su propio nivel ---
 ALERTAS_DIARIAS = [
