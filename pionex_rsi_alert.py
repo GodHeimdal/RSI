@@ -30,11 +30,11 @@ SIMBOLOS = [
     "ETH_USDT_PERP",
     "MUX_USDT_PERP",     # Micron tokenizado
     "METAX_USDT_PERP",   # Meta tokenizado
-    "WTI_USDT_PERP",
+    "WTI_USDT_PERP",     # Crudo tokenizado
 ]
-NIVEL_SOBREVENTA = 25
+NIVEL_SOBREVENTA = 30
 AVISAR_SOBRECOMPRA = True   # True = también avisa al cruzar hacia arriba de 70
-NIVEL_SOBRECOMPRA = 75
+NIVEL_SOBRECOMPRA = 70
 
 # --- Alertas DIARIAS: cada una con su propio nivel ---
 ALERTAS_DIARIAS = [
