@@ -31,6 +31,7 @@ SIMBOLOS = [
     "MUX_USDT_PERP",     # Micron tokenizado
     "METAX_USDT_PERP",   # Meta tokenizado
     "WTI_USDT_PERP",     # Crudo tokenizado
+    "NVDAX_USDT_PERP",   # Nvidia tokenizado
 ]
 NIVEL_SOBREVENTA = 30
 AVISAR_SOBRECOMPRA = True   # True = también avisa al cruzar hacia arriba de 70
